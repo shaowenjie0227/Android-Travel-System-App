@@ -1,0 +1,124 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "邛海湿地公园",
+      "description": "邛海湿地公园位于四川省凉山彝族自治州西昌市，是国家AAAA级旅游景区。公园内水域辽阔，是西南地区最大的高原淡水湖，被誉为'高原明珠'。这里不仅风景优美，还是众多珍稀鸟类的栖息地。",
+      "imageUrl": "https://bkimg.cdn.bcebos.com/pic/cf1b9d16fdfaaf51521550a6875494eef01f7a31",
+      "tags": [
+        "自然风光",
+        "湿地公园",
+        "观鸟胜地"
+      ],
+      "viewCount": 12580,
+      "location": "四川省西昌市环海路",
+      "latitude": 27.836651,
+      "longitude": 102.283376
+    },
+    {
+      "id": 2,
+      "title": "泸山风景区",
+      "description": "泸山是西昌市的象征，海拔2300米，被誉为'西昌城市的天然屏障'。这里不仅可以俯瞰整个西昌城市全貌和邛海美景，还有著名的月城广场和泸山寺等人文景观。夜晚的泸山更是观赏西昌夜景的绝佳地点。",
+      "imageUrl": "https://img2.baidu.com/it/u=1873112030,1193429772&fm=253&app=138&f=JPEG?w=693&h=500",
+      "tags": [
+        "山地风光",
+        "观景台",
+        "人文古迹"
+      ],
+      "viewCount": 9860,
+      "location": "四川省西昌市泸山路",
+      "latitude": 27.83393,
+      "longitude": 102.276057
+    },
+    {
+      "id": 3,
+      "title": "西昌卫星发射中心",
+      "description": "西昌卫星发射中心是中国重要的航天基地之一，这里不仅可以了解中国航天事业的发展历程，还能近距离观看火箭发射场等航天设施。中心内设有航天科普展览馆，是了解航天知识的理想去处。",
+      "imageUrl": "https://b0.bdstatic.com/ugc/cO5g0zCZDurad6OrrKk3Tgeb503c0dfed10e4a402a8628b060a5fa.jpg",
+      "tags": [
+        "科技景观",
+        "航天基地",
+        "教育基地"
+      ],
+      "viewCount": 15420,
+      "location": "四川省西昌市卫星路",
+      "latitude": 28.242207,
+      "longitude": 102.043822
+    },
+    {
+      "id": 4,
+      "title": "螺髻山",
+      "description": "螺髻山位于西昌市西南部，是道教名山，以其独特的螺丝状山形而得名。这里不仅风景秀丽，还是避暑胜地，夏季平均气温只有15℃左右。山上有著名的螺髻山温泉和道教圣地太上老君殿。",
+      "imageUrl": "https://qcloud.dpfile.com/pc/2OhD4pkvEwtlLi4RrMssHD_Md9lWruzldaCIs28xmE3LGChcZyc5rt217mHqjnZS.jpg",
+      "tags": [
+        "道教圣地",
+        "避暑胜地",
+        "自然风光"
+      ],
+      "viewCount": 7890,
+      "location": "四川省西昌市螺髻山景区",
+      "latitude": 27.578667,
+      "longitude": 102.397074
+    },
+    {
+      "id": 5,
+      "title": "西昌古城",
+      "description": "西昌古城保留了大量明清时期的建筑，街道古朴，是了解西昌历史文化的重要窗口。这里的彝族特色小吃和手工艺品都很有特色。古城内的月城广场是西昌最热闹的商业文化中心。",
+      "imageUrl": "https://p2.cri.cn/M00/87/A1/rBABC2Zfv0aASJ_NAAAAAAAAAAA308.600x312.jpg",
+      "tags": [
+        "历史古迹",
+        "彝族文化",
+        "美食街区"
+      ],
+      "viewCount": 11230,
+      "location": "四川省西昌市古城区",
+      "latitude": 27.578667,
+      "longitude": 102.397074
+    },
+    {
+      "id": 6,
+      "title": "西昌彝族火把节",
+      "description": "火把节是彝族最重要的传统节日，每年农历六月二十四日举行。节日期间有篝火晚会、赛马、摔跤等丰富多彩的民族活动。这是体验彝族文化的最佳时机，游客可以参与传统彝族歌舞表演和品尝特色美食。",
+      "imageUrl": "https://q5.itc.cn/q_70/images03/20240716/a01186e7c4f74c39b5782b9c895daa6f.png",
+      "tags": [
+        "民族节日",
+        "文化活动",
+        "民俗体验"
+      ],
+      "viewCount": 18650,
+      "location": "四川省西昌市市区",
+      "latitude": 27.87602,
+      "longitude": 102.269472
+    },
+    {
+      "id": 7,
+      "title": "邛海公园",
+      "description": "邛海公园是西昌市区重要的休闲场所，公园内有环湖步道、观景平台和游船码头。这里是观赏邛海日落的最佳地点，也是市民晨练和游客休闲的热门去处。公园内的音乐喷泉在夜晚尤为壮观。",
+      "imageUrl": "https://img2.baidu.com/it/u=73721418,4188527925&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
+      "tags": [
+        "城市公园",
+        "休闲娱乐",
+        "观景胜地"
+      ],
+      "viewCount": 14320,
+      "location": "四川省西昌市邛海路",
+      "latitude": 27.836651,
+      "longitude": 102.283376
+    },
+    {
+      "id": 8,
+      "title": "西昌彝族博物馆",
+      "description": "西昌彝族博物馆是了解彝族历史文化的重要场所，馆内收藏了大量彝族文物和艺术品。这里不仅展示了彝族的传统服饰、生活用品，还有珍贵的彝文典籍和历史文献。",
+      "imageUrl": "https://img.meituan.net/leadinimg/2ffc92999a82eef59f3785148264c858213618.webp%40750w_563h_1e_1c_1l_75q%7Cwatermark%3D1%26%26object%3DL3NjYXJsZXR0LzM0ODFhYzlkYjRkMGViYmNhZGIzNzU4YmE4YmJjODFhNDM4Mi5wbmc%3D%26p%3D9%26x%3D5%26y%3D45%7Cwatermark%3D2%26%26text%3D54K55bCP6K%2BEMDE4MTg3MzI1OQ%3D%3D%26size%3D32%26x%3D14%26y%3D16%26type%3DUEZC%26p%3D9%7Cformat%3Djpeg",
+      "tags": [
+        "博物馆",
+        "文化展览",
+        "彝族文化"
+      ],
+      "viewCount": 6780,
+      "location": "四川省西昌市文化路",
+      "latitude": 27.875034,
+      "longitude": 102.258334
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+安卓端，申请百度地图SDK  AK密钥申请地址https://lbsyun.baidu.com/apiconsole/key,然后 AndroidManifest.xml 替换
+    <meta-data
+            android:name="com.baidu.lbsapi.API_KEY"
+            android:value="nExSVt7QwlLycUVwCCaUr5mYR04pWGBY" >
+        </meta-data>
+ApiClient.java
+    public static final String BASE_URL = "http://192.168.0.5:8080/"; // Android模拟器访问本机
+这个ip地址要改成自己电脑 cmd命令行输入ipconfig查看
+项目配置jdk21,
+
+java 后端jdk21
+
+web后台管理系统用户名 admin  密码123456

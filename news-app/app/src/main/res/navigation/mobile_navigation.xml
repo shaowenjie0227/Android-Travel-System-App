@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_login">
+    <fragment
+        android:id="@+id/navigation_login"
+        android:name="com.xhx.travel.ui.login.LoginFragment"
+        android:label="登录"
+        tools:layout="@layout/fragment_login" />
+    <fragment
+        android:id="@+id/navigation_register"
+        android:name="com.xhx.travel.ui.login.RegisterFragment"
+        android:label="注册"
+        tools:layout="@layout/fragment_register" />
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.xhx.travel.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_map"
+        android:name="com.xhx.travel.ui.map.MapFragment"
+        android:label="@string/title_map"
+        tools:layout="@layout/fragment_map" />
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.xhx.travel.ui.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.xhx.travel.ui.notifications.NotificationsFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_notifications" />
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.xhx.travel.ui.detail.SearchFragment"
+        android:label="搜索"
+        tools:layout="@layout/fragment_search" />
+    <fragment
+        android:id="@+id/navigation_favorites"
+        android:name="com.xhx.travel.ui.favorites.FavoritesFragment"
+        android:label="我的收藏"
+        tools:layout="@layout/fragment_favorites">
+        <action android:id="@+id/action_navigation_favorites_to_detailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_likes"
+        android:name="com.xhx.travel.ui.likes.LikesFragment"
+        android:label="我的点赞"
+        tools:layout="@layout/fragment_likes">
+        <action android:id="@+id/action_navigation_likes_to_detailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_history"
+        android:name="com.xhx.travel.ui.notifications.HistoryFragment"
+        android:label="历史记录"
+        tools:layout="@layout/fragment_history" />
+    <fragment
+        android:id="@+id/navigation_collect"
+        android:name="com.xhx.travel.ui.notifications.CollectFragment"
+        android:label="我的收藏"
+        tools:layout="@layout/fragment_history" />
+
+    <fragment
+        android:id="@+id/navigation_fix_pwd"
+        android:name="com.xhx.travel.ui.notifications.FixPwdFragment"
+        android:label="修改密码"
+        tools:layout="@layout/fragment_fix_pwd" />
+
+    <fragment
+        android:id="@+id/navigation_my_reservations"
+        android:name="com.xhx.travel.ui.reservations.MyReservationsFragment"
+        android:label="我的预约"
+        tools:layout="@layout/fragment_my_reservations">
+        <action android:id="@+id/action_navigation_my_reservations_to_detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.xhx.travel.ui.detail.DetailFragment"
+        android:label="详情"
+        tools:layout="@layout/fragment_detail">
+        <argument
+            android:name="travel_item"
+            app:argType="com.xhx.travel.bean.TravelItem" />
+    </fragment>
+</navigation>

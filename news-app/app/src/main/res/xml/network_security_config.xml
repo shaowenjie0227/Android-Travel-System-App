@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 基本配置，允许明文流量 -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- 特定域名配置 -->
+    <domain-config>
+        <!-- 百度相关域名 -->
+        <domain includeSubdomains="true">baidu.com</domain>
+        <domain includeSubdomains="true">bkimg.cdn.bcebos.com</domain>
+        <domain includeSubdomains="true">img2.baidu.com</domain>
+        <domain includeSubdomains="true">b0.bdstatic.com</domain>
+
+        <!-- 其他域名 -->
+        <domain includeSubdomains="true">api2.newsminer.net</domain>
+        <domain includeSubdomains="true">qcloud.dpfile.com</domain>
+        <domain includeSubdomains="true">cri.cn</domain>
+        <domain includeSubdomains="true">itc.cn</domain>
+        <domain includeSubdomains="true">meituan.net</domain>
+
+        <!-- 信任系统和用户证书 -->
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </domain-config>
+</network-security-config>
